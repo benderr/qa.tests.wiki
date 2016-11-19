@@ -4,14 +4,12 @@
 ### GET запрос на сервер, вида:
 http://localhost:3001/getdata/{type}
 type - параметр может принимать значения ip (ИП) и legal (ЮЛ)
-### Возможные коды ошибок
-см. [Коды ошибок в HTTP ответах ](https://wiki.isimplelab.com/pages/viewpage.action?pageId=10519532)
 ### Алгоритм проверки: http://zapolnenie.info/algoritm-proverki-ogrn/
 ### Пример вызова сервиса из командной строки:
 > npm run ogrn
 ### Пример вызова теста
 > npm test --grep ./test/ogrn.spec.js
-
+Что возвращает: 13 или 15 значный огрн в зависимости от параметра
 
 
 # 2. Сервис по генерации СНИЛС
@@ -24,6 +22,7 @@ http://localhost:3001/getdata/{type}
 > npm run ogrn
 ### Пример вызова теста
 > npm test --grep ./test/ogrn.spec.js
+Что возвращает: СНИЛС
 
 
 # 3. Сервис по генерации ИНН
