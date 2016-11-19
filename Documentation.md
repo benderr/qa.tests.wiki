@@ -525,3 +525,15 @@ http://localhost:3400/getdata?options=красный,белый,черный
 > node ./customoptions.microservice/app.js
 ### Пример вызова теста
 > npm test ./test/customoptions.spec.js
+
+
+# 47. Сервис по генерации пола
+Микросервис генерирует пол в зависимости от выбранного языка
+## Передача сообщения
+### GET запрос на сервер, вида:
+http://localhost:3334/getdata/{lang},
+где lang- параметр, принимающий значения rus или eng
+### Пример вызова сервиса из командной строки:
+> node ./sex.microservice/app.js
+### Пример вызова теста
+> npm test ./test/sex.spec.js
