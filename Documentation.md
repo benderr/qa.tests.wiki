@@ -8,9 +8,9 @@ type - параметр может принимать значения ip (ИП)
 см. [Коды ошибок в HTTP ответах ](https://wiki.isimplelab.com/pages/viewpage.action?pageId=10519532)
 ### Алгоритм проверки: http://zapolnenie.info/algoritm-proverki-ogrn/
 > ### Пример вызова сервиса из командной строки:
-> > node ./ogrn.microservice/app.js
+> node ./ogrn.microservice/app.js
 > ### Пример вызова теста
-> > npm test ./test/ogrn.spec.js
+> npm test ./test/ogrn.spec.js
 
 
 
