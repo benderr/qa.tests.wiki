@@ -537,3 +537,27 @@ http://localhost:3334/getdata/{lang},
 > node ./sex.microservice/app.js
 > ### Пример вызова теста
 > npm test ./test/sex.spec.js
+
+
+# 48. Сервис по генерации индекса
+Микросервис генерирует индекс, который принимает значение от 150000 до 699999
+## Передача сообщения
+### GET запрос на сервер, вида:
+http://localhost:3335/getdata
+> ### Пример вызова сервиса из командной строки:
+> node ./postindex.microservice/app.js
+> ### Пример вызова теста
+> npm test ./test/postindex.spec.js
+
+
+
+# 49. Сервис по генерации улицы
+Микросервис генерирует улицу в зависимости от выбранного города
+## Передача сообщения
+### GET запрос на сервер, вида:
+http://localhost:3333/getdata/{city},
+где city- параметр, принимающий значения moscow, ufa или kazan
+> ### Пример вызова сервиса из командной строки:
+> node ./cityStreet.microservice/app.js
+> ### Пример вызова теста
+> npm test ./test/cityStreet.spec.js
