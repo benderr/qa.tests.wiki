@@ -8,9 +8,10 @@ type - параметр может принимать значения ip (ИП)
 см. [Коды ошибок в HTTP ответах ](https://wiki.isimplelab.com/pages/viewpage.action?pageId=10519532)
 ### Алгоритм проверки: http://zapolnenie.info/algoritm-proverki-ogrn/
 ### Пример вызова сервиса из командной строки:
-> npm run ogrn
+> node ./ogrn.microservice/app.js
 ### Пример вызова теста
-> npm test --grep ./test/ogrn.spec.js
+> npm test ./test/ogrn.spec.js
+
 
 
 
@@ -18,36 +19,39 @@ type - параметр может принимать значения ip (ИП)
 Микросервис предназначен для генерации страхового номера индивидуального лицевого счёта(СНИЛС).
 ### Передача сообщения
 ### GET запрос на сервер, вида:
-http://localhost:3001/getdata/{type}
+http://localhost:3003/getdata
 ### Алгоритм проверки: https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5_%D1%87%D0%B8%D1%81%D0%BB%D0%BE#.D0.A1.D1.82.D1.80.D0.B0.D1.85.D0.BE.D0.B2.D0.BE.D0.B9_.D0.BD.D0.BE.D0.BC.D0.B5.D1.80_.D0.B8.D0.BD.D0.B4.D0.B8.D0.B2.D0.B8.D0.B4.D1.83.D0.B0.D0.BB.D1.8C.D0.BD.D0.BE.D0.B3.D0.BE_.D0.BB.D0.B8.D1.86.D0.B5.D0.B2.D0.BE.D0.B3.D0.BE_.D1.81.D1.87.D1.91.D1.82.D0.B0_.28.D0.A0.D0.BE.D1.81.D1.81.D0.B8.D1.8F.29
 ### Пример вызова сервиса из командной строки:
-> npm run ogrn
+> node ./snils.microservice/app.js
 ### Пример вызова теста
-> npm test --grep ./test/ogrn.spec.js
+> npm test ./test/snils.spec.js
+
 
 
 # 3. Сервис по генерации ИНН
 Микросервис предназначен для генерации ИНН в зависимости от параметров: 10 цифр для ЮЛ и 12 цифр для ИП.
 ### Передача сообщения
 ### GET запрос на сервер, вида:
-http://localhost:3001/getdata/{type}
+http://localhost:3002/getdata/{type}
+type - параметр может принимать значения ip (ИП) и legal (ЮЛ)
 ### Алгоритм проверки: https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5_%D1%87%D0%B8%D1%81%D0%BB%D0%BE#.D0.9D.D0.BE.D0.BC.D0.B5.D1.80.D0.B0_.D0.98.D0.9D.D0.9D
 ### Пример вызова сервиса из командной строки:
-> npm run ogrn
+> node ./inn.microservice/app.js
 ### Пример вызова теста
-> npm test --grep ./test/ogrn.spec.js
+> npm test ./test/inn.spec.js
+
 
 
 # 4. Сервис по генерации номера банковской карты
 Микросервис предназначен для генерации номера банковской карты.
 ## Передача сообщения
 ### GET запрос на сервер, вида:
-http://localhost:3001/getdata/{type}
+http://localhost:3005/getdata
 ### Алгоритм проверки: https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5_%D1%87%D0%B8%D1%81%D0%BB%D0%BE#.D0.9D.D0.BE.D0.BC.D0.B5.D1.80.D0.B0_.D0.B1.D0.B0.D0.BD.D0.BA.D0.BE.D0.B2.D1.81.D0.BA.D0.B8.D1.85_.D0.BA.D0.B0.D1.80.D1.82
 ### Пример вызова сервиса из командной строки:
-> npm run ogrn
+> node ./card.microservice/app.js
 ### Пример вызова теста
-> npm test --grep ./test/ogrn.spec.js
+> npm test ./test/card.spec.js
 
 
 
@@ -55,12 +59,12 @@ http://localhost:3001/getdata/{type}
 Микросервис предназначен для генерации номера банковской карты.
 ## Передача сообщения
 ### GET запрос на сервер, вида:
-http://localhost:3001/getdata/{type}
+http://localhost:3001/getdata
 ### Алгоритм проверки: http://zapolnenie.info/algoritm-proverki-ogrn/
 ### Пример вызова сервиса из командной строки:
-> npm run ogrn
+> node ./kpp.microservice/app.js
 ### Пример вызова теста
-> npm test --grep ./test/ogrn.spec.js
+> npm test ./test/kpp.spec.js
 
 
 # 6. Сервис по генерации комментария
@@ -74,7 +78,14 @@ http://localhost:3301/getdata
 > npm test ./test/comments.spec.js
 
 # 7. Сервис по генерации кадастрового номера
-
+Микросервис предназначен для генерации кадастрового номера.
+## Передача сообщения
+### GET запрос на сервер, вида:
+http://localhost:3398/getdata
+### Пример вызова сервиса из командной строки:
+> node ./kadastr.microservice/app.js
+### Пример вызова теста
+> npm test ./test/kadastr.spec.js
 
 # 8. Сервис по генерации телефона
 
