@@ -352,9 +352,27 @@ http://localhost:3313/getdata
 
 
 # 32. Сервис по генерации БИК
+Микросервис предназначен для генерации БИК.
+## Передача сообщения
+### GET запрос на сервер, вида:
+http://localhost:3009/getdata
+### Алгоритм проверки: http://zapolnenie.info/algoritm-proverki-ogrn/
+### Пример вызова сервиса из командной строки:
+> node ./bik.microservice/app.js
+### Пример вызова теста
+> npm test ./test/bik.spec.js
+
 
 # 33. Сервис по генерации КБК
-
+Микросервис предназначен для генерации КБК.
+## Передача сообщения
+### GET запрос на сервер, вида:
+http://localhost:3011/getdata
+### Алгоритм проверки: http://zapolnenie.info/algoritm-proverki-ogrn/
+### Пример вызова сервиса из командной строки:
+> node ./kbk.microservice/app.js
+### Пример вызова теста
+> npm test ./test/kbk.spec.js
 
 
 # 34. Сервис по генерации названия металла
@@ -498,3 +516,12 @@ http://localhost:3332/getdata
 ### Пример вызова теста
 > npm test ./test/doctype.spec.js
 
+# 46. Сервис по генерации custom option
+Микросервис возвращает случайное значение из переданных в url,в параметре options через запятую.
+## Передача сообщения
+### GET запрос на сервер, вида:
+http://localhost:3400/getdata?options=красный,белый,черный
+### Пример вызова сервиса из командной строки:
+> node ./customoptions.microservice/app.js
+### Пример вызова теста
+> npm test ./test/customoptions.spec.js
