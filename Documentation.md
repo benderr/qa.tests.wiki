@@ -424,26 +424,30 @@ http://localhost:3323/getdata
 
 
 # 38. Сервис по генерации фамилии
-Микросервис предназначен для генерации фамилии.
+Микросервис предназначен для генерации фамилии в зависимости от параметров: пола и языка
 Возвращает фамилию в текстовом формате.
 ## Передача сообщения
 ### GET запрос на сервер, вида:
-http://localhost:3325/getdata
+http://localhost:3325/getdata/{language}/{sex}
+language может принимать eng, rus
+sex может принимать male, female
 > ### Пример вызова сервиса из командной строки:
-> node ./______.microservice/app.js
+> node ./surname.microservice/app.js
 > ### Пример вызова теста
-> npm test ./test/______.spec.js
+> npm test ./test/surname.spec.js
 
 # 39. Сервис по генерации отчества
 Микросервис предназначен для генерации отчества.
 Возвращает звания в текстовом формате.
 ## Передача сообщения
 ### GET запрос на сервер, вида:
-http://localhost:3328/getdata
+http://localhost:3328/getdata/{language}/{sex}
+language может принимать eng, rus
+sex может принимать male, female
 > ### Пример вызова сервиса из командной строки:
-> node ./______.microservice/app.js
+> node ./midname.microservice/app.js
 > ### Пример вызова теста
-> npm test ./test/______.spec.js
+> npm test ./test/midname.spec.js
 
 
 # 40. Сервис по генерации должности
