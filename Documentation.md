@@ -7,10 +7,10 @@ type - параметр может принимать значения ip (ИП)
 ### Возможные коды ошибок
 см. [Коды ошибок в HTTP ответах ](https://wiki.isimplelab.com/pages/viewpage.action?pageId=10519532)
 ### Алгоритм проверки: http://zapolnenie.info/algoritm-proverki-ogrn/
-### Пример вызова сервиса из командной строки:
-> node ./ogrn.microservice/app.js
-### Пример вызова теста
-> npm test ./test/ogrn.spec.js
+> ### Пример вызова сервиса из командной строки:
+> > node ./ogrn.microservice/app.js
+> ### Пример вызова теста
+> > npm test ./test/ogrn.spec.js
 
 
 
