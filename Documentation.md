@@ -9,3 +9,5 @@ http://
 ### Возможные коды ошибок
 см. [Коды ошибок в HTTP ответах ](https://wiki.isimplelab.com/pages/viewpage.action?pageId=10519532)
 ### Алгоритм проверки: http://zapolnenie.info/algoritm-proverki-ogrn/
+### Пример вызова сервиса:
+> 123
