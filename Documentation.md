@@ -616,3 +616,24 @@ http://localhost:3338/getdata
 > ### Пример вызова теста
 > npm test ./test/cvv.spec.js
 
+# 54. Сервис по генерации наименования страны
+Микросервис генерирует полное и краткое наименование страны.
+## Передача сообщения
+### GET запрос на сервер, вида:
+http://localhost:3340/getdata/{country}
+country может принимать параметры: shortcountry, fullcountry
+> ### Пример вызова сервиса из командной строки:
+> node ./country.microservice/app.js
+> ### Пример вызова теста
+> npm test ./test/country.spec.js
+
+# 54. Сервис по генерации 
+Микросервис генерирует полное и краткое наименование страны.
+## Передача сообщения
+### GET запрос на сервер, вида:
+http://localhost:3340/getdata/{country}
+country может принимать параметры: shortcountry, fullcountry
+> ### Пример вызова сервиса из командной строки:
+> node ./country.microservice/app.js
+> ### Пример вызова теста
+> npm test ./test/country.spec.js
