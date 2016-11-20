@@ -693,3 +693,13 @@ http://localhost:3404/getdata?symbols={string}&size={int}
 > node ./passportinter.microservice/app.js
 > ### Пример вызова теста
 > npm test ./test/passportinter.spec.js
+
+# 60. Сервис по генерации времени
+Микросервис предназначен для генерации времени.
+## Передача сообщения
+### GET запрос на сервер, вида:
+http://localhost:3344/getdata
+> ### Пример вызова сервиса из командной строки:
+> node ./time.microservice/app.js
+> ### Пример вызова теста
+> npm test ./test/time.spec.js
