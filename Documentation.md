@@ -650,3 +650,16 @@ sex может принимать male, female
 > node ./fio.microservice/app.js
 > ### Пример вызова теста
 > npm test ./test/fio.spec.js
+
+# 56. Сервис по генерации Даты
+Микросервис предназначен для генерации Даты.
+Возвращает дату в текстовом формате
+## Передача сообщения
+### GET запрос на сервер, вида:
+http://localhost:3095/getdata/{type}
+type может принимать ddMMyyyy, ddMMyy, today, tomorrow, yesterday, целочисленное число
+
+> ### Пример вызова сервиса из командной строки:
+> node ./date.microservice/app.js
+> ### Пример вызова теста
+> npm test ./test/date.spec.js
