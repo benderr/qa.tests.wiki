@@ -703,3 +703,13 @@ http://localhost:3344/getdata
 > node ./time.microservice/app.js
 > ### Пример вызова теста
 > npm test ./test/time.spec.js
+
+# 61. Сервис по генерации серии-номера трудовой книжки
+Микросервис предназначен для генерации серии-номера трудовой книжки.
+## Передача сообщения
+### GET запрос на сервер, вида:
+http://localhost:3408/getdata
+> ### Пример вызова сервиса из командной строки:
+> node ./workbook.microservice/app.js
+> ### Пример вызова теста
+> npm test ./test/workbook.spec.js
