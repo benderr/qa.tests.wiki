@@ -637,3 +637,16 @@ name может принимать параметры: shortname, fullname
 > node ./organization.microservice/app.js
 > ### Пример вызова теста
 > npm test ./test/organization.spec.js
+
+# 55. Сервис по генерации ФИО
+Микросервис предназначен для генерации ФИО.
+Возвращает именя в текстовом формате.
+## Передача сообщения
+### GET запрос на сервер, вида:
+http://localhost:3310/getdata/{language}/{sex}
+language может принимать eng, rus
+sex может принимать male, female
+> ### Пример вызова сервиса из командной строки:
+> node ./fio.microservice/app.js
+> ### Пример вызова теста
+> npm test ./test/fio.spec.js
