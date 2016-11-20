@@ -360,7 +360,6 @@ http://localhost:3313/getdata
 ## Передача сообщения
 ### GET запрос на сервер, вида:
 http://localhost:3009/getdata
-### Алгоритм проверки: http://zapolnenie.info/algoritm-proverki-ogrn/
 > ### Пример вызова сервиса из командной строки:
 > node ./bik.microservice/app.js
 > ### Пример вызова теста
@@ -372,7 +371,6 @@ http://localhost:3009/getdata
 ## Передача сообщения
 ### GET запрос на сервер, вида:
 http://localhost:3011/getdata
-### Алгоритм проверки: http://zapolnenie.info/algoritm-proverki-ogrn/
 > ### Пример вызова сервиса из командной строки:
 > node ./kbk.microservice/app.js
 > ### Пример вызова теста
