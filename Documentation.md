@@ -656,8 +656,39 @@ sex может принимать male, female
 ### GET запрос на сервер, вида:
 http://localhost:3095/getdata/{type}
 type может принимать ddMMyyyy, ddMMyy, today, tomorrow, yesterday, целочисленное число
-
 > ### Пример вызова сервиса из командной строки:
 > node ./date.microservice/app.js
 > ### Пример вызова теста
 > npm test ./test/date.spec.js
+
+# 57. Сервис по генерации custom string
+Микросервис предназначен для генерации custom string.
+## Передача сообщения
+### GET запрос на сервер, вида:
+http://localhost:3405/getdata?symbols={string}&size={int}
+> ### Пример вызова сервиса из командной строки:
+> node ./customstring.microservice/app.js
+> ### Пример вызова теста
+> npm test ./test/customstring.spec.js
+
+
+# 58. Сервис по генерации серии-номера паспорта РФ
+Микросервис предназначен для генерации серии-номер паспорта РФ.
+## Передача сообщения
+### GET запрос на сервер, вида:
+http://localhost:3403/getdata
+> ### Пример вызова сервиса из командной строки:
+> node ./passport.microservice/app.js
+> ### Пример вызова теста
+> npm test ./test/passport.spec.js
+
+
+# 59. Сервис по генерации серии-номера загранпаспорт
+Микросервис предназначен для генерации серии-номера загранпаспорт.
+## Передача сообщения
+### GET запрос на сервер, вида:
+http://localhost:3404/getdata?symbols={string}&size={int}
+> ### Пример вызова сервиса из командной строки:
+> node ./passportinter.microservice/app.js
+> ### Пример вызова теста
+> npm test ./test/passportinter.spec.js
