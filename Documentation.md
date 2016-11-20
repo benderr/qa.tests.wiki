@@ -627,13 +627,13 @@ country может принимать параметры: shortcountry, fullcoun
 > ### Пример вызова теста
 > npm test ./test/country.spec.js
 
-# 54. Сервис по генерации 
-Микросервис генерирует полное и краткое наименование страны.
+# 54. Сервис по генерации организационно правовая форма
+Микросервис генерирует полное и краткое наименование организационно правовой формы.
 ## Передача сообщения
 ### GET запрос на сервер, вида:
-http://localhost:3340/getdata/{country}
-country может принимать параметры: shortcountry, fullcountry
+http://localhost:3339/getdata/{name}
+name может принимать параметры: shortname, fullname
 > ### Пример вызова сервиса из командной строки:
-> node ./country.microservice/app.js
+> node ./organization.microservice/app.js
 > ### Пример вызова теста
-> npm test ./test/country.spec.js
+> npm test ./test/organization.spec.js
