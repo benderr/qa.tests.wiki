@@ -4,6 +4,7 @@
 ### GET запрос на сервер, вида:
 http://localhost:3001/getdata/{type}
 type - параметр может принимать значения ip (ИП) и legal (ЮЛ)
+Если не указан type, то выдаст рандомный огрн 13 или 15 цифр
 ### Возможные коды ошибок
 см. [Коды ошибок в HTTP ответах ](https://wiki.isimplelab.com/pages/viewpage.action?pageId=10519532)
 ### Алгоритм проверки: http://zapolnenie.info/algoritm-proverki-ogrn/
